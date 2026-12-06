@@ -13,15 +13,3 @@ Full-stack developer & AI enthusiast building web apps, automation tools, and ML
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=joelonney&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joelonney&layout=compact&theme=tokyonight" height="165" />
-</p>
-
-### 🔥 Contribution Streak
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=joelonney&theme=tokyonight" />
-</p>

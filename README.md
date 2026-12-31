@@ -20,6 +20,3 @@ Full-stack developer & AI enthusiast building web apps, automation tools, and ML
   <img src="https://streak-stats.demolab.com/?user=joelonney&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=joelonney&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
-</p>
